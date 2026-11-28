@@ -8,7 +8,7 @@ public class FactoryDesignPatternDemo3 {
 
 	    PaymentGateway factory = new PaymentGateway(); // Creating Factory object
 
-	    Payment p = factory.getPayment(paymentType); // Loose coupling through Payment interface
+	    Payment p = factory.getPayment(paymentType); // Loose coupling through Payment interface  // similar to ->   Payment p = new CreditCardPayment();   
 
 	    p.processPayment(); // Runtime Polymorphism
 	    p.applyDiscount(); // Runtime Polymorphism

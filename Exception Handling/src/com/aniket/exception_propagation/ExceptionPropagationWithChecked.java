@@ -39,7 +39,7 @@ public class ExceptionPropagationWithChecked
     {
         IO.println("m2 method started !!!");
 
-        Class.forName("com.ravi.exception_propagation.Sample1");
+        Class.forName("com.aniket.exception_propagation.Sample1");
 
         IO.println("m2 method ended !!!");
     }

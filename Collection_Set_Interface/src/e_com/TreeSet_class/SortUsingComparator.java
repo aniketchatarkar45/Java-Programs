@@ -1,0 +1,29 @@
+package e_com.TreeSet_class;
+
+import java.util.TreeSet;
+
+record Product(Integer id, String name, Double price)
+{
+}
+
+public class SortUsingComparator
+{
+	public static void main(String[] args)
+	{
+		TreeSet<Product> ts1 = new TreeSet<>((p1, p2)-> Integer.compare(p1.id(), p2.id()));
+		ts1.add(new Product(333, "Mobile", 56789D));
+		ts1.add(new Product(111, "Laptop", 46789D));
+		ts1.add(new Product(222, "Camera", 96789D));
+		
+		IO.println("Sorting based on the Id :");
+		ts1.forEach(IO::println);
+		
+		TreeSet<Product> ts2 = new TreeSet<>((p1, p2)-> Double.compare(p1.price(), p2.price()));
+		ts2.add(new Product(333, "Mobile", 56789D));
+		ts2.add(new Product(111, "Laptop", 46789D));
+		ts2.add(new Product(222, "Camera", 96789D));
+		
+		IO.println("Sorting based on the Price :");
+		ts2.forEach(IO::println);
+	}
+}

@@ -1,5 +1,7 @@
 package elc;
 
+import blc.BillSystem;   //Imported BLC Package class.
+
 import java.util.Scanner;
 
 public class MainForBillSys {
@@ -22,7 +24,7 @@ public class MainForBillSys {
 			itemPrice[i] = sc.nextDouble();
 		}
 		
-		double totalBill = blc.BillSystem.calculateBill(itemPrice);
+		double totalBill = BillSystem.calculateBill(itemPrice);
 		
 		System.out.println("Your name is : "+name.toUpperCase());
 		System.out.println("Your total bill is : "+totalBill);

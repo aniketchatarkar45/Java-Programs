@@ -26,6 +26,7 @@ public class ComparatorDemo1
 		
 		IO.println();
 		
+		//Lambda
 		Comparator<Student> lastNameComparator = (s1, s2) -> 
 		{
 			return s1.lastName().compareTo(s2.lastName());

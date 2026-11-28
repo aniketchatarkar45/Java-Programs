@@ -5,7 +5,7 @@ import java.util.*;
 public class Gadget 
 {
 	public static void main(String []args)
-    {
+    {		
         Scanner sc = new Scanner(System.in);
 
         int choice = sc.nextInt();

@@ -55,7 +55,7 @@ public class CustomerComparator
 			public int compare(Customer c1, Customer c2) 
 			{
 				return c1.id() - c2.id();
-				//return Integer.compare(c1.id(), c1.id());
+				//return Integer.compare(c1.id(), c2.id());
 			}
 		};
 		

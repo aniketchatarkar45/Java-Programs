@@ -7,7 +7,7 @@ record Employee(Integer id, String name) implements Comparable<Employee>
 	@Override
 	public int compareTo(Employee e2) 
 	{
-		return this.id - e2.id;
+		return this.name.compareTo(e2.name);
 	}
 }
 
@@ -28,7 +28,7 @@ public class ComparableDemo1
 		
 		Arrays.sort(employees);
 		
-		IO.println("\nSorted data based on the ID:");
+		IO.println("\nSorted data based on the Name:");
 		for(Employee employee : employees)
 		{
 			IO.println(employee);

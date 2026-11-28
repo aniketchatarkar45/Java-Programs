@@ -207,10 +207,32 @@ public class JdbcApp13 {
 	}
 	
 
-	public static void main(String[] args) {
+	public static void main(String[] args) 
+	{		
 		JdbcApp13 obj = new JdbcApp13();
-		obj.checkTicket();
-		obj.bookTicket();
-		obj.cancelTicket();
+		
+		IO.println("1. Check Ticket");
+		IO.println("2. Book Ticket");
+		IO.println("3. Cancel Ticket");
+		IO.println("Enter your choice:");
+		int choice = obj.sc.nextInt();
+		
+		switch(choice)
+		{ 
+			case 1 ->
+			{
+				obj.checkTicket();
+			}
+			case 2 ->
+			{
+				obj.bookTicket();
+			}
+			case 3 ->
+			{
+				obj.cancelTicket(); 
+			}
+			default -> IO.println("Invalid Choice");
+			}
+		}
 	}
-}
+

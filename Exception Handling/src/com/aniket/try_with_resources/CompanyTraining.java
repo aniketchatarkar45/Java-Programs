@@ -19,7 +19,7 @@ public class CompanyTraining
         IO.println("Enter Duration in (hr) : ");
         int duration = Integer.parseInt(sc.nextLine());
 
-        try(sc)
+        try(sc)   //resources closes here in try block
         {
             if(duration < 2)
             {
